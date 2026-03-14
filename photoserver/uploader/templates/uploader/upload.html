@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Photo</title>
+    <style>
+        body {font-family: Arial, Helvetica, sans-serif; text-align: center; margin-top: 50px;}
+        form {border: 1px solid #ddd; padding: 20px; display: inline-block;}
+        button {padding: 10px 20px; cursor: pointer;}
+    </style>
+</head>
+<body>
+    <h2>Upload Photo</h2>
+    <form action="" method="post" enctype="multipart/form-data">
+        {%csrf_token %}
+        <input type="file" name="images" id="dropbox" required multiple>
+        <br><br>
+        <button type="submit">Upload Photos</button>
+    </form>
+
+    <br><br>
+    <a href="{% url 'gallery' %}">View Gallery</a>
+</body>
+</html>

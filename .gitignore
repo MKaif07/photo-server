@@ -1,0 +1,4 @@
+venv/
+photoserver/media/
+__pycache__
+*.sqlite3
